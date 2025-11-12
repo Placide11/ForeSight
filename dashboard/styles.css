@@ -1,0 +1,207 @@
+body {
+  font-family: 'Inter', "Poppins", "Segoe UI", Arial, sans-serif; /* Added Inter for a modern look */
+  background: #f4f6f9; /* Light, neutral background */
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 950px; /* Slightly wider container */
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05), 0 0 0 1px rgba(0,0,0,0.02); /* More professional shadow */
+  padding: 40px;
+}
+
+h1 {
+  text-align: center;
+  color: #1a237e; /* Darker primary color */
+  margin-bottom: 20px;
+  font-size: 2.2em;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  color: #1a237e;
+  border-left: 4px solid #1a73e8;
+  padding-left: 10px;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.panel {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03); /* Soft panel shadow */
+}
+
+#previewWrap {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#preview {
+  max-width: 100%;
+  max-height: 400px; /* Max height for preview */
+  object-fit: contain;
+  border-radius: 10px;
+  display: none;
+  border: 1px solid #ddd;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+button {
+  width: 100%; /* Full width button */
+  background: #1a73e8;
+  color: white;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  background: #0b5ed7;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* --- Result and Advice Styles --- */
+
+.result-card {
+  border-radius: 10px;
+  overflow: hidden; /* Contains the color bar */
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.advice-color-bar {
+  height: 8px;
+}
+
+.result {
+  padding: 15px;
+  background: #f8f9fa; /* Lighter background for the text area */
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.result strong {
+  font-size: 1.1em;
+  color: #1a237e;
+}
+
+.result ul {
+  padding-left: 20px;
+  margin-top: 8px;
+}
+
+.advice {
+  margin-top: 0;
+  padding: 20px;
+  border-left: 5px solid; /* Will be dynamically colored */
+  background: #fff;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.advice h3 {
+  color: #1a237e;
+  margin-top: 0;
+  font-size: 1.3em;
+  border-bottom: 1px dashed #eee;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.advice p {
+  margin-top: 0;
+}
+
+/* Dynamic Color Utility Classes */
+.color-Glaucoma { background-color: #d32f2f; } /* Red for severe warning */
+.color-Cataract { background-color: #ffa000; } /* Amber for caution */
+.color-DiabeticRetinopathy { background-color: #f57c00; } /* Orange for serious condition */
+.color-Conjunctivitis { background-color: #43a047; } /* Green for treatable/mild */
+.color-Normal { background-color: #1e88e5; } /* Blue for healthy/good news */
+
+.border-Glaucoma { border-left-color: #d32f2f !important; }
+.border-Cataract { border-left-color: #ffa000 !important; }
+.border-DiabeticRetinopathy { border-left-color: #f57c00 !important; }
+.border-Conjunctivitis { border-left-color: #43a047 !important; }
+.border-Normal { border-left-color: #1e88e5 !important; }
+
+/* --- Steps Section --- */
+.steps {
+  display: flex; /* Changed to flex for better control over alignment */
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 50px;
+  background: #e8f0fe; /* Light blue background for emphasis */
+  border-radius: 12px;
+  padding: 30px;
+  border: 1px solid #d1e3ff;
+}
+
+.step {
+  flex: 1;
+  min-width: 150px; /* Smaller minimum width for flexibility */
+  background: white;
+  border: 1px solid #d1e3ff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.step-number {
+  font-weight: 700;
+  font-size: 20px;
+  color: #1a73e8; /* Blue accent */
+  border-bottom: none;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.step-content h3 {
+  margin: 0;
+  font-size: 15px;
+  color: #1a237e;
+}
+
+.step-content p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+
+/* --- Disclaimer and Footer --- */
+.disclaimer {
+  margin-top: 40px;
+  padding: 20px;
+  background: #fffde7;
+  border-left: 6px solid #fbc02d;
+  border-radius: 10px;
+}
+
+.disclaimer h2 {
+  color: #795548;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #777;
+  font-size: 13px;
+}

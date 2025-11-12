@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ForeSight</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>ForeSight</h1>
+
+    <section class="panel upload-section">
+      <h2>Upload Image</h2>
+      <input id="imageFile" type="file" accept="image/*" />
+      <div id="previewWrap"><img id="preview" alt="preview" /></div>
+      <button id="classifyBtn">Classify Image</button>
+      <div id="loading" class="status" style="display:none">Running inference…</div>
+    </section>
+
+    <section class="panel">
+      <h2>Result</h2>
+      <div id="resultCard" class="result-card">
+        <div id="adviceColorBar" class="advice-color-bar"></div>
+        <div id="resultBox" class="result">No results yet</div>
+        <div id="adviceBox" class="advice" style="display:none;"></div>
+      </div>
+      </section>
+
+    <section class="disclaimer">
+      <h2>Medical Disclaimer</h2>
+      <p>
+        This is a simulated AI classification for informational and research purposes only and is
+        <strong>NOT a medical diagnosis</strong>. Please consult a qualified ophthalmologist or
+        healthcare professional for any health concerns or before making any medical decisions.
+      </p>
+    </section>
+
+    <section class="steps">
+      <div class="step">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3>Upload Image</h3>
+          <p>User captures and uploads eye image through intuitive interface.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h3>AI Analysis</h3>
+          <p>CNN model analyzes patterns and features in the image.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h3>Classification</h3>
+          <p>System identifies most likely disease from trained dataset.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">04</div>
+        <div class="step-content">
+          <h3>Results Display</h3>
+          <p>Clear diagnosis with symptom information provided to user.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">05</div>
+        <div class="step-content">
+          <h3>Professional Referral</h3>
+          <p>User guided to seek timely medical attention.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer><small>© 2025 ForeSight</small></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
